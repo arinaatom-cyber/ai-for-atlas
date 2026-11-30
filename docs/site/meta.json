@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-23T18:15:14.127839+00:00",
-  "new_projects_count": 23,
-  "publications_analyzed": 34,
+  "generated_at": "2026-11-30T18:45:53.967006+00:00",
+  "new_projects_count": 1,
+  "publications_analyzed": 35,
   "literature_semantic": 8,
-  "cohort_literature_count": 2,
+  "cohort_literature_count": 3,
   "abstract_llm_read": 0,
   "abstract_atlas_fit_yes": 1,
   "semantic_from_abstract": 0,

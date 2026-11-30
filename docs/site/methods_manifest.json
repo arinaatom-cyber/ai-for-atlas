@@ -1,7 +1,7 @@
 {
   "pipeline_name": "Atlas Discovery Agent",
-  "generated_at": "2026-11-23T18:15:14.127839+00:00",
-  "pipeline_git_commit": "d833340eaaf1b3d7ff5489c954fb752c76a50e8c",
+  "generated_at": "2026-11-30T18:45:53.967006+00:00",
+  "pipeline_git_commit": "a5126bb2995e8e4482b2244b36cc6ce67a2fbd55",
   "llm_locked": {
     "provider": "ollama",
     "model": "qwen2.5:3b",
@@ -308,17 +308,17 @@
     "strict_sample_design": true
   },
   "funnel": {
-    "raw_novel_repos": 465,
-    "candidates": 23,
+    "raw_novel_repos": 20,
+    "candidates": 1,
     "manual_check": 0,
-    "rejected_material": 32,
-    "filtered_out": 453,
-    "already_in_catalog": 28
+    "rejected_material": 186,
+    "filtered_out": 370,
+    "already_in_catalog": 24
   },
   "literature_screening": {
-    "publications_scanned": 34,
+    "publications_scanned": 35,
     "abstract_llm_read": 0,
-    "abstract_regex_only": 34,
+    "abstract_regex_only": 35,
     "abstract_exclusion_engine": 0,
     "abstract_llm_errors": {},
     "abstract_summary_sanitize": {
@@ -328,7 +328,7 @@
     "abstract_llm_max": 25,
     "atlas_fit_yes": 1,
     "atlas_fit_maybe": 15,
-    "literature_resolved": 1,
+    "literature_resolved": 0,
     "semantic_from_abstract": 0,
     "regex_only_publications": [
       {
@@ -512,6 +512,12 @@
         "abstract_reader": "regex"
       },
       {
+        "title": "CDC73 suppresses lung adenocarcinoma via the PTEN/AKT pathway and exhibits biomarker and functional potential in extracellular vesicles.",
+        "pmid": "42855461",
+        "doi": "10.1038/s41420-026-03305-6",
+        "abstract_reader": "regex"
+      },
+      {
         "title": "Inhibition of NAMPT targets DNA damage response to sensitize alkylating chemotherapy in TP53 mutant mantle cell lymphoma.",
         "pmid": "41428986",
         "doi": "10.1182/bloodadvances.2025016765",
@@ -537,7 +543,7 @@
       }
     ],
     "preprints": 3,
-    "peer_reviewed": 31
+    "peer_reviewed": 32
   },
   "dedup": {
     "exact_id_pmid_doi": "already_in_catalog (all PXD/PDC/MSV/IPX in the Project ID cell)",
@@ -545,22 +551,18 @@
     "jaccard_close_match": 0.72,
     "close_match_verdict": "requires_manual_check (not auto-excluded)"
   },
-  "tmt_plex_unspecified_by_source": {
-    "pride": 24
-  },
+  "tmt_plex_unspecified_by_source": {},
   "pdc_tmt_plex_unspecified": 0,
   "failed_source_requests": {
-    "pride": 0,
+    "pride": 8,
     "pdc": 0,
-    "massive": 3,
+    "massive": 0,
     "iprox": 3
   },
   "possible_pmid_match": [],
   "data_availability_gate": {
-    "quant_table": 17,
-    "omics_unknown": 18,
-    "processed_psm": 6,
-    "omics_protein": 5
+    "quant_table": 1,
+    "omics_protein": 1
   },
   "confidence_model": "Rule-based tiers A–D (not calibrated LLM probability)",
   "catalog_read_only": true,
