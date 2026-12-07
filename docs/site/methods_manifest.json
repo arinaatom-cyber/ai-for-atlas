@@ -1,7 +1,7 @@
 {
   "pipeline_name": "Atlas Discovery Agent",
-  "generated_at": "2026-11-30T18:45:53.967006+00:00",
-  "pipeline_git_commit": "a5126bb2995e8e4482b2244b36cc6ce67a2fbd55",
+  "generated_at": "2026-12-07T20:08:24.582542+00:00",
+  "pipeline_git_commit": "1539c2ee7e5146314db3f891a47a2d61b01d2ad7",
   "llm_locked": {
     "provider": "ollama",
     "model": "qwen2.5:3b",
@@ -308,17 +308,17 @@
     "strict_sample_design": true
   },
   "funnel": {
-    "raw_novel_repos": 20,
-    "candidates": 1,
+    "raw_novel_repos": 884,
+    "candidates": 22,
     "manual_check": 0,
-    "rejected_material": 186,
-    "filtered_out": 370,
-    "already_in_catalog": 24
+    "rejected_material": 468,
+    "filtered_out": 423,
+    "already_in_catalog": 31
   },
   "literature_screening": {
-    "publications_scanned": 35,
+    "publications_scanned": 37,
     "abstract_llm_read": 0,
-    "abstract_regex_only": 35,
+    "abstract_regex_only": 37,
     "abstract_exclusion_engine": 0,
     "abstract_llm_errors": {},
     "abstract_summary_sanitize": {
@@ -326,11 +326,17 @@
       "gloss_rewritten": 0
     },
     "abstract_llm_max": 25,
-    "atlas_fit_yes": 1,
+    "atlas_fit_yes": 2,
     "atlas_fit_maybe": 15,
-    "literature_resolved": 0,
+    "literature_resolved": 1,
     "semantic_from_abstract": 0,
     "regex_only_publications": [
+      {
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "pmid": "43136800",
+        "doi": "10.1002/alz71965_003870",
+        "abstract_reader": "regex"
+      },
       {
         "title": "Comprehensive Proteomic Analysis of Dysferlinopathy Unveiling Molecular Mechanisms and Biomarkers Linked to Pathological Progression.",
         "pmid": "39350328",
@@ -392,15 +398,15 @@
         "abstract_reader": "regex"
       },
       {
-        "title": "Targeting PTGDS Promotes ferroptosis in peripheral T cell lymphoma through regulating HMOX1-mediated iron metabolism.",
-        "pmid": "39706989",
-        "doi": "10.1038/s41416-024-02919-w",
-        "abstract_reader": "regex"
-      },
-      {
         "title": "The Ubiquitin Ligase CHIP Accelerates Papillary Thyroid Carcinoma Metastasis via the Transgelin-Matrix Metalloproteinase-9 Axis.",
         "pmid": "39869438",
         "doi": "10.1021/acs.jproteome.4c00726",
+        "abstract_reader": "regex"
+      },
+      {
+        "title": "Targeting PTGDS Promotes ferroptosis in peripheral T cell lymphoma through regulating HMOX1-mediated iron metabolism.",
+        "pmid": "39706989",
+        "doi": "10.1038/s41416-024-02919-w",
         "abstract_reader": "regex"
       },
       {
@@ -467,6 +473,12 @@
         "title": "TMT-based proteomics analysis identifies RPLP1 as a key protein target in ursolic acid Inhibition of colorectal cancer.",
         "pmid": "40889039",
         "doi": "10.1007/s12672-025-03486-z",
+        "abstract_reader": "regex"
+      },
+      {
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "pmid": "43136684",
+        "doi": "10.1002/alz71965_010554",
         "abstract_reader": "regex"
       },
       {
@@ -543,7 +555,7 @@
       }
     ],
     "preprints": 3,
-    "peer_reviewed": 32
+    "peer_reviewed": 34
   },
   "dedup": {
     "exact_id_pmid_doi": "already_in_catalog (all PXD/PDC/MSV/IPX in the Project ID cell)",
@@ -551,18 +563,22 @@
     "jaccard_close_match": 0.72,
     "close_match_verdict": "requires_manual_check (not auto-excluded)"
   },
-  "tmt_plex_unspecified_by_source": {},
+  "tmt_plex_unspecified_by_source": {
+    "pride": 233
+  },
   "pdc_tmt_plex_unspecified": 0,
   "failed_source_requests": {
-    "pride": 8,
+    "pride": 0,
     "pdc": 0,
-    "massive": 0,
+    "massive": 3,
     "iprox": 3
   },
   "possible_pmid_match": [],
   "data_availability_gate": {
-    "quant_table": 1,
-    "omics_protein": 1
+    "quant_table": 16,
+    "omics_unknown": 17,
+    "processed_psm": 6,
+    "omics_protein": 5
   },
   "confidence_model": "Rule-based tiers A–D (not calibrated LLM probability)",
   "catalog_read_only": true,
