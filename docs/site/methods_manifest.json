@@ -1,7 +1,7 @@
 {
   "pipeline_name": "Atlas Discovery Agent",
-  "generated_at": "2026-12-07T20:08:24.582542+00:00",
-  "pipeline_git_commit": "1539c2ee7e5146314db3f891a47a2d61b01d2ad7",
+  "generated_at": "2026-12-15T01:52:23.229822+00:00",
+  "pipeline_git_commit": "6b756fef0d2c57b10b988d4826e270581b19ae97",
   "llm_locked": {
     "provider": "ollama",
     "model": "qwen2.5:3b",
@@ -308,17 +308,17 @@
     "strict_sample_design": true
   },
   "funnel": {
-    "raw_novel_repos": 884,
-    "candidates": 22,
+    "raw_novel_repos": 416,
+    "candidates": 20,
     "manual_check": 0,
-    "rejected_material": 468,
-    "filtered_out": 423,
-    "already_in_catalog": 31
+    "rejected_material": 35,
+    "filtered_out": 408,
+    "already_in_catalog": 24
   },
   "literature_screening": {
-    "publications_scanned": 37,
+    "publications_scanned": 38,
     "abstract_llm_read": 0,
-    "abstract_regex_only": 37,
+    "abstract_regex_only": 38,
     "abstract_exclusion_engine": 0,
     "abstract_llm_errors": {},
     "abstract_summary_sanitize": {
@@ -327,7 +327,7 @@
     },
     "abstract_llm_max": 25,
     "atlas_fit_yes": 2,
-    "atlas_fit_maybe": 15,
+    "atlas_fit_maybe": 14,
     "literature_resolved": 1,
     "semantic_from_abstract": 0,
     "regex_only_publications": [
@@ -374,15 +374,15 @@
         "abstract_reader": "regex"
       },
       {
-        "title": "Integrative multi-omics refines the molecular subtypes of thyroid cancers and enhances cancer-progression prediction: a retrospective cohort study.",
-        "pmid": "41728981",
-        "doi": "10.1097/js9.0000000000004979",
-        "abstract_reader": "regex"
-      },
-      {
         "title": "Proteomics profiling reveals the potential targets of Apatinib inhibiting the proliferation of glioma U251 cell.",
         "pmid": "40493991",
         "doi": "10.1016/j.bbrc.2025.152148",
+        "abstract_reader": "regex"
+      },
+      {
+        "title": "Integrative multi-omics refines the molecular subtypes of thyroid cancers and enhances cancer-progression prediction: a retrospective cohort study.",
+        "pmid": "41728981",
+        "doi": "10.1097/js9.0000000000004979",
         "abstract_reader": "regex"
       },
       {
@@ -455,6 +455,12 @@
         "title": "The PD Effluentome-A Multi-Omics Atlas Defining the Composition, Transport Dynamics, and Molecular Origin of Peritoneal Dialysis Effluent.",
         "pmid": "42646630",
         "doi": "10.3390/medsci14040496",
+        "abstract_reader": "regex"
+      },
+      {
+        "title": "Proteomic Profiling of Epithelial Ovarian Cancer Based on Multi-Project Data: Machine Learning, Cross-Project Validation, and Candidate Biomarkers Concordant in Tissue and Extracellular Vesicles.",
+        "pmid": "43176318",
+        "doi": "10.3390/ijms272310881",
         "abstract_reader": "regex"
       },
       {
@@ -555,7 +561,7 @@
       }
     ],
     "preprints": 3,
-    "peer_reviewed": 34
+    "peer_reviewed": 35
   },
   "dedup": {
     "exact_id_pmid_doi": "already_in_catalog (all PXD/PDC/MSV/IPX in the Project ID cell)",
@@ -564,7 +570,7 @@
     "close_match_verdict": "requires_manual_check (not auto-excluded)"
   },
   "tmt_plex_unspecified_by_source": {
-    "pride": 233
+    "pride": 42
   },
   "pdc_tmt_plex_unspecified": 0,
   "failed_source_requests": {
@@ -575,10 +581,10 @@
   },
   "possible_pmid_match": [],
   "data_availability_gate": {
-    "quant_table": 16,
-    "omics_unknown": 17,
+    "quant_table": 14,
+    "omics_unknown": 16,
     "processed_psm": 6,
-    "omics_protein": 5
+    "omics_protein": 4
   },
   "confidence_model": "Rule-based tiers A–D (not calibrated LLM probability)",
   "catalog_read_only": true,
